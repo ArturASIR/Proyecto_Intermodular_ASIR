@@ -39,3 +39,13 @@ Desarrollar una plataforma colaborativa dirigida a la comunidad de pescadores en
 5. Incorporar un sistema de reseñas, comentarios y valoraciones mediante una puntuación de entre una y cinco estrellas.
 6. Permitir a los usuarios registrados publicar nuevos spots y participar en la comunidad.
 7. Ofrecer la posibilidad de realizar publicaciones de forma anónima, sin mostrar públicamente la identidad del autor.
+
+### 1.5. Interesados
+
+| Interesado | Relación con el proyecto | Necesidad principal |
+|---|---|---|
+| Pescadores registrados | Usuarios que publican spots y participan en la comunidad | Compartir lugares, rutas, experiencias e incidencias |
+| Pescadores visitantes | Usuarios que consultan la plataforma sin registrarse | Descubrir lugares y consultar información |
+| Administrador de la plataforma | Responsable de gestionar y supervisar la aplicación | Mantener el correcto funcionamiento y moderar contenidos |
+| Comunidad de pescadores | Colectivo al que se dirige el proyecto | Disponer de información compartida sobre lugares de pesca |
+| Administraciones y organismos medioambientales | Entidades relacionadas con la gestión y conservación de los espacios naturales | Conocer posibles incidencias ambientales y proteger los espacios naturales |
