@@ -39,6 +39,7 @@ Desarrollar una plataforma colaborativa dirigida a la comunidad de pescadores en
 5. Incorporar un sistema de reseñas, comentarios y valoraciones mediante una puntuación de entre una y cinco estrellas.
 6. Permitir a los usuarios registrados publicar nuevos spots y participar en la comunidad.
 7. Ofrecer la posibilidad de realizar publicaciones de forma anónima, sin mostrar públicamente la identidad del autor.
+8. Incorporar un sistema de notificación de incidencias ambientales que permita a los usuarios registrados informar sobre problemas como acumulación de basura, contaminación o vertidos, adjuntando fotografías y la ubicación correspondiente para que otros usuarios puedan consultar estos avisos.
 
 ### 1.5. Interesados
 
