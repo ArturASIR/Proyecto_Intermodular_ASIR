@@ -23,3 +23,19 @@ Otra de las dificultades aparece cuando se intenta acceder a determinados lugare
 Además, la información disponible sobre los diferentes lugares de pesca puede encontrarse dispersa, dificultando la comparación entre distintas ubicaciones. Conocer las experiencias de otros pescadores, consultar fotografías, valorar las características de cada lugar y disponer de opiniones de personas que ya lo han visitado puede resultar complicado.
 
 Por todo ello, se identifica la necesidad de facilitar el intercambio de información entre pescadores y mejorar el acceso al conocimiento sobre diferentes lugares de pesca.
+
+### 1.4. Objetivos
+
+**Objetivo general**
+
+Desarrollar una plataforma colaborativa dirigida a la comunidad de pescadores en España que permita descubrir, compartir y consultar lugares de pesca, facilitando información sobre sus ubicaciones, rutas de acceso y experiencias de otros usuarios.
+
+**Objetivos específicos**
+
+1. Permitir la consulta de diferentes lugares de pesca dentro del territorio español, incluso sin necesidad de registrarse.
+2. Facilitar la localización geográfica de los spots mediante un mapa interactivo.
+3. Permitir compartir rutas e indicaciones para acceder a lugares de pesca, especialmente aquellos de difícil acceso.
+4. Facilitar la publicación de fotografías de los lugares y de las capturas realizadas.
+5. Incorporar un sistema de reseñas, comentarios y valoraciones mediante una puntuación de entre una y cinco estrellas.
+6. Permitir a los usuarios registrados publicar nuevos spots y participar en la comunidad.
+7. Ofrecer la posibilidad de realizar publicaciones de forma anónima, sin mostrar públicamente la identidad del autor.
