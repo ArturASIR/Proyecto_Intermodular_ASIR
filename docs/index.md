@@ -1,10 +1,10 @@
 
 # Proyecto Intermodular ASIR
 
-Bienvenido a la documentación de mi Proyecto Intermodular de 2.º de Administración de Sistemas Informáticos en Red (ASIR).
+## Plataforma colaborativa para descubrir y compartir lugares de pesca
 
-En este espacio se recogerá la documentación, planificación y desarrollo del proyecto.
+Bienvenido a la documentación del Proyecto Intermodular de 2.º de Administración de Sistemas Informáticos en Red (ASIR).
 
-## Documentación
+Este proyecto consiste en desarrollar una plataforma colaborativa dirigida a la comunidad de pescadores en España. Su finalidad es facilitar el descubrimiento y la difusión de lugares de pesca mediante geolocalización, fotografías, rutas de acceso y experiencias compartidas por los usuarios.
 
-Puedes consultar los diferentes apartados del proyecto desde el menú de navegación.
+En esta documentación se recoge la información relativa al desarrollo del proyecto, sus objetivos y las diferentes fases de trabajo.
